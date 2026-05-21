@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ParkSmart – Ağıllı Parking Tətbiqi</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" />
+</head>
+<body>
+
+  <!-- ===== HERO SECTION ===== -->
+  <header class="hero">
+    <nav class="navbar">
+      <div class="logo">
+        <i class="ti ti-parking" aria-hidden="true"></i>
+        ParkSmart
+      </div>
+      <ul class="nav-links">
+        <li><a href="#features">Xüsusiyyətlər</a></li>
+        <li><a href="#how">Necə işləyir</a></li>
+        <li><a href="#demo">Demo</a></li>
+        <li><a href="#team">Komanda</a></li>
+        <li><a href="#contact" class="btn-outline">Əlaqə</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menyu aç">
+        <i class="ti ti-menu-2"></i>
+      </button>
+    </nav>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="live-dot"></span>Bakı şəhərində canlı test
+      </div>
+      <h1>Parkingə vaxt itirmə,<br><span class="accent">ağıllı park et.</span></h1>
+      <p class="hero-sub">Real vaxtda boş parking yerləri tap, birbaşa naviqasiya al, vaxtını və yanacağını qənaət et.</p>
+      <div class="hero-actions">
+        <a href="#demo" class="btn-primary">
+          <i class="ti ti-device-mobile" aria-hidden="true"></i>
+          Demo-ya bax
+        </a>
+        <a href="https://github.com/YOUR_USERNAME/parksmart" class="btn-ghost" target="_blank" rel="noopener">
+          <i class="ti ti-brand-github" aria-hidden="true"></i>
+          GitHub
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="hstat"><strong>10–20 dəq</strong><span>vaxt itkisi azalır</span></div>
+        <div class="hstat-sep"></div>
+        <div class="hstat"><strong>4 lot</strong><span>Bakıda aktiv</span></div>
+        <div class="hstat-sep"></div>
+        <div class="hstat"><strong>₼1.00–2.00</strong><span>saat başına</span></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== PROBLEM SECTION ===== -->
+  <section class="section problem-section" id="problem">
+    <div class="container">
+      <div class="section-label">Problem</div>
+      <h2>Hər gün milyonlar parking tapmaq üçün vaxt itirir</h2>
+      <div class="problem-grid">
+        <div class="problem-card">
+          <i class="ti ti-clock-exclamation" aria-hidden="true"></i>
+          <h3>10–20 dəqiqə</h3>
+          <p>Sürücülər işin hər gününü parking axtararaq keçirir. Bu il ərzində günlərlə vaxt itkisinə bərabərdir.</p>
+        </div>
+        <div class="problem-card">
+          <i class="ti ti-gas-station" aria-hidden="true"></i>
+          <h3>Yanacaq israfı</h3>
+          <p>Boş parking axtarışında yüzlərlə litr yanacaq yanır, atmosferə lazımsız CO₂ buraxılır.</p>
+        </div>
+        <div class="problem-card">
+          <i class="ti ti-traffic-cone" aria-hidden="true"></i>
+          <h3>Trafik sıxlığı</h3>
+          <p>Parking axtaran maşınlar küçələri bloklaşdırır, bütün şəhər trafikini yavaşıdır.</p>
+        </div>
+        <div class="problem-card">
+          <i class="ti ti-mood-sad" aria-hidden="true"></i>
+          <h3>Stress və gec qalma</h3>
+          <p>Ali hər səhər ofisə gec çatır, çünki 15 dəqiqəni parking axtararaq keçirir.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURES SECTION ===== -->
+  <section class="section features-section" id="features">
+    <div class="container">
+      <div class="section-label">Xüsusiyyətlər</div>
+      <h2>ParkSmart nə edir?</h2>
+      <div class="features-grid">
+        <div class="feature-item">
+          <div class="feat-icon-wrap teal">
+            <i class="ti ti-map-2" aria-hidden="true"></i>
+          </div>
+          <h3>Canlı parking xəritəsi</h3>
+          <p>Bütün parking yerləri real vaxtda göstərilir. Yaşıl = boş, qırmızı = dolu.</p>
+        </div>
+        <div class="feature-item">
+          <div class="feat-icon-wrap blue">
+            <i class="ti ti-antenna-bars-5" aria-hidden="true"></i>
+          </div>
+          <h3>Sensor texnologiyası</h3>
+          <p>Hər yer sensör ilə izlənir. Avtomobil çıxanda sistem dərhal yenilənir.</p>
+        </div>
+        <div class="feature-item">
+          <div class="feat-icon-wrap purple">
+            <i class="ti ti-navigation" aria-hidden="true"></i>
+          </div>
+          <h3>GPS naviqasiya</h3>
+          <p>Boş yerə birbaşa yönləndirilmə. Trafik nəzərə alınır, ən sürətli yol göstərilir.</p>
+        </div>
+        <div class="feature-item">
+          <div class="feat-icon-wrap amber">
+            <i class="ti ti-calendar-event" aria-hidden="true"></i>
+          </div>
+          <h3>Rezervasiya (tezliklə)</h3>
+          <p>Əvvəlcədən yer ayır. Gəlməzdən əmin ol ki, yerin saxlanılıb.</p>
+        </div>
+        <div class="feature-item">
+          <div class="feat-icon-wrap coral">
+            <i class="ti ti-credit-card" aria-hidden="true"></i>
+          </div>
+          <h3>Online ödəniş (tezliklə)</h3>
+          <p>Birbaşa appdan ödə. Nağd pul, kassa, növbə – heç biri lazım deyil.</p>
+        </div>
+        <div class="feature-item">
+          <div class="feat-icon-wrap green">
+            <i class="ti ti-brain" aria-hidden="true"></i>
+          </div>
+          <h3>AI proqnozlaşdırma (tezliklə)</h3>
+          <p>Süni intellekt saatlara görə parking dolluğunu öncədən bildirir.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW IT WORKS ===== -->
+  <section class="section how-section" id="how">
+    <div class="container">
+      <div class="section-label">Necə işləyir</div>
+      <h2>3 addımda parking tap</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">01</div>
+          <div class="step-icon"><i class="ti ti-device-mobile-search" aria-hidden="true"></i></div>
+          <h3>Appı aç</h3>
+          <p>Ünvanınıza çatmadan əvvəl ParkSmart-ı açın. Xəritədə ətrafınızdakı bütün lotlar görünür.</p>
+        </div>
+        <div class="step-arrow"><i class="ti ti-arrow-right" aria-hidden="true"></i></div>
+        <div class="step">
+          <div class="step-num">02</div>
+          <div class="step-icon"><i class="ti ti-map-pin-check" aria-hidden="true"></i></div>
+          <h3>Boş yeri seç</h3>
+          <p>Ən yaxın boş parking avtomatik vurğulanır. Qiyməti, məsafəni və boş yerləri görürsən.</p>
+        </div>
+        <div class="step-arrow"><i class="ti ti-arrow-right" aria-hidden="true"></i></div>
+        <div class="step">
+          <div class="step-num">03</div>
+          <div class="step-icon"><i class="ti ti-car" aria-hidden="true"></i></div>
+          <h3>Birbaşa get</h3>
+          <p>GPS naviqasiya işə düşür. Sən yalnız sürmə – app sənə yolu göstərəcək.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== APP DEMO ===== -->
+  <section class="section demo-section" id="demo">
+    <div class="container">
+      <div class="section-label">Demo</div>
+      <h2>Tətbiqin görünüşü</h2>
+      <p class="section-sub">Aşağıdakı interaktiv demo ilə tətbiqi sınayın</p>
+      <div class="demo-frame">
+        <div class="demo-phone">
+          <div class="phone-screen">
+
+            <!-- Status bar -->
+            <div class="pstatus">
+              <span>9:41</span>
+              <span class="app-name-p">ParkSmart</span>
+              <span class="picons"><i class="ti ti-wifi"></i> <i class="ti ti-battery-2"></i></span>
+            </div>
+
+            <!-- Search bar -->
+            <div class="psearch">
+              <div class="pavatar">A</div>
+              <div class="psearch-box">
+                <i class="ti ti-search"></i> Yaxınlıqda parking axtar…
+              </div>
+              <div class="pbell"><i class="ti ti-bell"></i><span class="bell-dot"></span></div>
+            </div>
+
+            <!-- Map placeholder -->
+            <div class="pmap" id="pmap">
+              <svg viewBox="0 0 296 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;">
+                <rect width="296" height="200" fill="#141c2b"/>
+                <line x1="0" y1="100" x2="296" y2="100" stroke="#1e2d3d" stroke-width="14"/>
+                <line x1="148" y1="0" x2="148" y2="200" stroke="#1e2d3d" stroke-width="14"/>
+                <line x1="0" y1="155" x2="296" y2="155" stroke="#1e2d3d" stroke-width="10"/>
+                <rect x="20" y="20" width="50" height="30" rx="3" fill="#1a2535"/>
+                <rect x="80" y="20" width="40" height="30" rx="3" fill="#1a2535"/>
+                <rect x="162" y="20" width="55" height="30" rx="3" fill="#1a2535"/>
+                <rect x="225" y="20" width="55" height="30" rx="3" fill="#1a2535"/>
+                <rect x="20" y="115" width="55" height="28" rx="3" fill="#1a2535"/>
+                <rect x="85" y="115" width="45" height="28" rx="3" fill="#1a2535"/>
+                <rect x="162" y="115" width="50" height="28" rx="3" fill="#1a2535"/>
+                <rect x="222" y="115" width="58" height="28" rx="3" fill="#1a2535"/>
+                <rect x="88" y="57" width="48" height="32" rx="4" fill="#0d2a1a"/>
+                <text x="112" y="54" fill="#7a8fa0" font-size="8" text-anchor="middle" font-family="sans-serif">Lot A</text>
+                <rect x="92" y="62" width="7" height="10" rx="1" fill="#00c97a"/>
+                <rect x="101" y="62" width="7" height="10" rx="1" fill="#00c97a"/>
+                <rect x="110" y="62" width="7" height="10" rx="1" fill="#e53535"/>
+                <rect x="119" y="62" width="7" height="10" rx="1" fill="#00c97a"/>
+                <rect x="92" y="76" width="7" height="10" rx="1" fill="#00c97a"/>
+                <rect x="101" y="76" width="7" height="10" rx="1" fill="#f59e0b"/>
+                <rect x="110" y="76" width="7" height="10" rx="1" fill="#00c97a"/>
+                <rect x="119" y="76" width="7" height="10" rx="1" fill="#e53535"/>
+                <rect x="160" y="57" width="48" height="32" rx="4" fill="#2a0d0d"/>
+                <text x="184" y="54" fill="#7a8fa0" font-size="8" text-anchor="middle" font-family="sans-serif">Lot B</text>
+                <rect x="164" y="62" width="7" height="10" rx="1" fill="#e53535"/>
+                <rect x="173" y="62" width="7" height="10" rx="1" fill="#e53535"/>
+                <rect x="182" y="62" width="7" height="10" rx="1" fill="#e53535"/>
+                <rect x="191" y="62" width="7" height="10" rx="1" fill="#00c97a"/>
+                <rect x="164" y="76" width="7" height="10" rx="1" fill="#e53535"/>
+                <rect x="173" y="76" width="7" height="10" rx="1" fill="#e53535"/>
+                <rect x="182" y="76" width="7" height="10" rx="1" fill="#e53535"/>
+                <rect x="191" y="76" width="7" height="10" rx="1" fill="#e53535"/>
+                <path d="M148 165 L148 105 L110 105" stroke="#4a9eff" stroke-width="2" fill="none" stroke-dasharray="6 4"/>
+                <circle cx="148" cy="170" r="7" fill="#4a9eff" opacity="0.3"/>
+                <circle cx="148" cy="170" r="5" fill="#4a9eff"/>
+                <circle cx="148" cy="170" r="3" fill="#fff"/>
+                <rect x="118" y="125" width="60" height="12" rx="6" fill="#4a9eff22"/>
+                <text x="148" y="134" text-anchor="middle" font-size="7" fill="#4a9eff" font-family="sans-serif" font-weight="500">280m → Lot A</text>
+              </svg>
+            </div>
+
+            <!-- Legend -->
+            <div class="plegend">
+              <span class="leg"><span class="ldot" style="background:#00c97a;"></span>Boş</span>
+              <span class="leg"><span class="ldot" style="background:#e53535;"></span>Dolu</span>
+              <span class="leg"><span class="ldot" style="background:#f59e0b;"></span>Rezerv</span>
+              <span class="leg live-leg"><span class="ldot blink" style="background:#00c97a;"></span>Canlı</span>
+            </div>
+
+            <!-- Bottom sheet -->
+            <div class="pbottom">
+              <div class="phandle"></div>
+              <div class="pnearest"><span class="ndot blink"></span> Ən yaxın boş parking — 280m</div>
+
+              <div class="plot-card active" data-lot="0">
+                <div class="plot-top">
+                  <div>
+                    <div class="plot-name">Lot A – Mərkəzi Parking</div>
+                    <div class="plot-addr">Nizami küç. 45, Bakı</div>
+                  </div>
+                  <div class="plot-right">
+                    <div class="plot-dist">280m</div>
+                    <div class="plot-price">₼1.50/saat</div>
+                  </div>
+                </div>
+                <div class="plot-spots">
+                  <div class="spots-mini">
+                    <span class="sm se"></span><span class="sm se"></span><span class="sm sf"></span><span class="sm se"></span>
+                    <span class="sm se"></span><span class="sm sr"></span><span class="sm se"></span><span class="sm sf"></span>
+                  </div>
+                  <div class="plot-stats">
+                    <div class="ps"><strong style="color:#00c97a">5</strong><small>Boş</small></div>
+                    <div class="ps"><strong style="color:#e53535">2</strong><small>Dolu</small></div>
+                    <div class="ps"><strong style="color:#f59e0b">1</strong><small>Rezerv</small></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="plot-card" data-lot="1">
+                <div class="plot-top">
+                  <div>
+                    <div class="plot-name">Lot B – AVM Parkı</div>
+                    <div class="plot-addr">İstiqlaliyyət küç. 12</div>
+                  </div>
+                  <div class="plot-right">
+                    <div class="plot-dist">520m</div>
+                    <div class="plot-price">₼2.00/saat</div>
+                  </div>
+                </div>
+                <div class="plot-spots">
+                  <div class="spots-mini">
+                    <span class="sm sf"></span><span class="sm sf"></span><span class="sm sf"></span><span class="sm se"></span>
+                    <span class="sm sf"></span><span class="sm sf"></span><span class="sm sf"></span><span class="sm sf"></span>
+                  </div>
+                  <div class="plot-stats">
+                    <div class="ps"><strong style="color:#00c97a">1</strong><small>Boş</small></div>
+                    <div class="ps"><strong style="color:#e53535">7</strong><small>Dolu</small></div>
+                    <div class="ps"><strong style="color:#f59e0b">0</strong><small>Rezerv</small></div>
+                  </div>
+                </div>
+              </div>
+
+              <button class="pnav-btn" id="navBtn">
+                <i class="ti ti-navigation"></i> Lot A-ya Naviqasiya Başlat
+              </button>
+            </div>
+
+            <!-- Bottom nav -->
+            <div class="pbottom-nav">
+              <div class="pnav active"><i class="ti ti-map-2"></i><span>Xəritə</span></div>
+              <div class="pnav"><i class="ti ti-search"></i><span>Axtar</span></div>
+              <div class="pnav"><i class="ti ti-bookmark"></i><span>Saxla</span></div>
+              <div class="pnav"><i class="ti ti-user"></i><span>Hesab</span></div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Stats side panel -->
+        <div class="demo-stats">
+          <div class="dstat-card">
+            <h4>Canlı statistika</h4>
+            <div class="dstat-grid">
+              <div class="dstat green"><div class="dv" id="ec">47</div><div class="dl">Boş yer</div></div>
+              <div class="dstat red"><div class="dv" id="fc">83</div><div class="dl">Dolu yer</div></div>
+              <div class="dstat blue"><div class="dv">4</div><div class="dl">Aktiv lot</div></div>
+              <div class="dstat amber"><div class="dv">2.4dk</div><div class="dl">Orta tapma</div></div>
+            </div>
+          </div>
+          <div class="dstat-card">
+            <h4>Bütün lotlar</h4>
+            <div class="dlot-row"><div><b>Lot A – Mərkəzi</b><br><small>₼1.50/saat · 280m</small></div><span class="badge-g">5 boş</span></div>
+            <div class="dlot-row"><div><b>Lot B – AVM</b><br><small>₼2.00/saat · 520m</small></div><span class="badge-r">1 boş</span></div>
+            <div class="dlot-row"><div><b>Lot C – Ofis</b><br><small>₼1.00/saat · 740m</small></div><span class="badge-a">3 rezerv</span></div>
+            <div class="dlot-row"><div><b>Lot D – Univ.</b><br><small>Pulsuz · 1.1km</small></div><span class="badge-g">12 boş</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TEAM SECTION ===== -->
+  <section class="section team-section" id="team">
+    <div class="container">
+      <div class="section-label">Komanda</div>
+      <h2>Layihəni kim hazırlayıb?</h2>
+      <div class="team-grid">
+        <div class="team-card">
+          <div class="team-avatar" style="background:#1e3a5f; color:#4a9eff;">İƏ</div>
+          <h3>İsmayıl Əliyev</h3>
+          <div class="team-role">CEO &amp; Qurucu</div>
+          <p>Strateji qərarlar, investor əlaqələri, biznes inkişafı</p>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar" style="background:#1f2a0d; color:#639922;">H</div>
+          <h3>Həmzə</h3>
+          <div class="team-role">CTO – Texnologiya rəhbəri</div>
+          <p>App inkişafı, sensor inteqrasiyası, cloud sistemlər</p>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar" style="background:#2a1a0d; color:#ba7517;">C</div>
+          <h3>Ceyhun</h3>
+          <div class="team-role">Marketing rəhbəri</div>
+          <p>Tətbiq tanıdılması, sosial media, müştəri əlaqələri</p>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar" style="background:#1a0d2a; color:#7f77dd;">V</div>
+          <h3>Vüsal</h3>
+          <div class="team-role">Əməliyyat rəhbəri</div>
+          <p>Günlük əməliyyatlar, müştəri dəstəyi, parking ortaqlıqları</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FINANCIAL SECTION ===== -->
+  <section class="section financial-section" id="financial">
+    <div class="container">
+      <div class="section-label">Maliyyə planı</div>
+      <h2>Böyümə proqnozu</h2>
+      <div class="fin-grid">
+        <div class="fin-card">
+          <div class="fin-year">İl 1</div>
+          <div class="fin-rev">$15,000 <span>gəlir</span></div>
+          <div class="fin-cost">$20,000 <span>xərc</span></div>
+          <div class="fin-profit loss">-$5,000 <span>zərər</span></div>
+          <div class="fin-bar"><div class="fb-fill" style="width:40%; background:#e53535;"></div></div>
+        </div>
+        <div class="fin-card">
+          <div class="fin-year">İl 2</div>
+          <div class="fin-rev">$40,000 <span>gəlir</span></div>
+          <div class="fin-cost">$25,000 <span>xərc</span></div>
+          <div class="fin-profit even">+$15,000 <span>mənfəət</span></div>
+          <div class="fin-bar"><div class="fb-fill" style="width:70%; background:#f59e0b;"></div></div>
+        </div>
+        <div class="fin-card">
+          <div class="fin-year">İl 3</div>
+          <div class="fin-rev">$80,000 <span>gəlir</span></div>
+          <div class="fin-cost">$40,000 <span>xərc</span></div>
+          <div class="fin-profit profit">+$40,000 <span>mənfəət</span></div>
+          <div class="fin-bar"><div class="fb-fill" style="width:100%; background:#00c97a;"></div></div>
+        </div>
+      </div>
+      <div class="startup-table">
+        <h3>Başlanğıc xərcləri (Cəmi: $20,000)</h3>
+        <table>
+          <thead><tr><th>Xərc maddəsi</th><th>Məbləğ</th></tr></thead>
+          <tbody>
+            <tr><td>Mobil app inkişafı</td><td>$8,000</td></tr>
+            <tr><td>Server &amp; cloud sistemi</td><td>$2,000</td></tr>
+            <tr><td>Sensorlar &amp; avadanlıq</td><td>$5,000</td></tr>
+            <tr><td>Marketinq</td><td>$3,000</td></tr>
+            <tr><td>Komanda əməliyyatları</td><td>$2,000</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== INVESTOR SECTION ===== -->
+  <section class="section investor-section" id="contact">
+    <div class="container investor-inner">
+      <div class="section-label">İnvestorlar üçün</div>
+      <h2>"Ağıllı parking — ağıllı şəhər deməkdir."</h2>
+      <p>Biz smart city texnologiyalarına inanan investor və tərəfdaşlar axtarırıq. Layihəmizin böyük potensialı var.</p>
+      <div class="invest-points">
+        <div class="ip"><i class="ti ti-trending-up"></i> Artan şəhər parklanma problemi</div>
+        <div class="ip"><i class="ti ti-world"></i> Smart city bazarı sürətlə böyüyür</div>
+        <div class="ip"><i class="ti ti-users"></i> Geniş hədəf auditoriya</div>
+        <div class="ip"><i class="ti ti-scale"></i> Şkalalanabilen biznes modeli</div>
+      </div>
+      <a href="mailto:info@parksmart.az" class="btn-primary">
+        <i class="ti ti-mail"></i> Bizimlə əlaqə saxla
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="logo"><i class="ti ti-parking"></i> ParkSmart</div>
+      <p>© 2025 ParkSmart. Bakı Dövlət Universiteti – Sahibkarlıq kursunun layihəsi.</p>
+      <div class="footer-links">
+        <a href="https://github.com/YOUR_USERNAME/parksmart" target="_blank" rel="noopener"><i class="ti ti-brand-github"></i> GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
